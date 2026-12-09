@@ -1,0 +1,10 @@
+services:
+  conversion_tools_web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: conversion_tools_web
+    container_name: conversion_tools_web
+    ports:
+      - "5001:8080"
+    restart: unless-stopped
